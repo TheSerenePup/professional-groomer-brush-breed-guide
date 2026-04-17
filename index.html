@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>Best Brush for My Dog Breed | Pro Groomer Guide</title>
+  <meta name="description" content="Professional groomers reveal the #1 mistake pet parents make: using the wrong brush. Find your breed’s perfect match and stop guessing.">
+  <style>
+    /* RESET & VARIABLES — MOBILE FIRST, CLEAN ELEGANCE */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-light: #fefcf5;
+      --paper-white: #ffffff;
+      --ink-black: #1e1e1e;
+      --soft-gray: #5a5a5a;
+      --warm-accent: #b76e3e;
+      --sage-trust: #3a5f4e;
+      --border-soft: #e7e0d5;
+      --shadow-card: 0 8px 20px rgba(0, 0, 0, 0.03), 0 2px 6px rgba(0, 0, 0, 0.05);
+      --shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.06);
+      --font-serif: 'Georgia', 'Times New Roman', serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-light);
+      color: var(--ink-black);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      padding: 0 16px 32px;
+    }
+
+    .page-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--paper-white);
+      border-radius: 32px 32px 28px 28px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      padding: 24px 20px 36px;
+    }
+
+    /* TYPOGRAPHY — WARM & READABLE */
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      color: #1f2e28;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 1.7rem;
+      margin: 28px 0 12px;
+      border-left: 5px solid var(--warm-accent);
+      padding-left: 18px;
+    }
+
+    h3 {
+      font-size: 1.3rem;
+      margin: 20px 0 10px;
+      color: #2e3e37;
+    }
+
+    p {
+      margin-bottom: 1.2rem;
+      color: #2c2c2c;
+      font-size: 1.05rem;
+    }
+
+    .meta-hook {
+      font-size: 1.15rem;
+      color: var(--soft-gray);
+      margin-bottom: 24px;
+      font-style: italic;
+      border-bottom: 1px solid var(--border-soft);
+      padding-bottom: 18px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      margin-bottom: 24px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: var(--sage-trust);
+      color: white;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 6px 14px;
+      border-radius: 30px;
+      margin-bottom: 16px;
+    }
+
+    .hero-image-placeholder {
+      background: #d9d2c5;
+      border-radius: 24px;
+      margin: 20px 0 8px;
+      aspect-ratio: 2 / 3;
+      max-width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600"><rect width="400" height="600" fill="%23e2d9cd"/><circle cx="200" cy="210" r="70" fill="%23b2957a"/><rect x="150" y="290" width="100" height="180" fill="%231e1e1e"/><rect x="120" y="310" width="160" height="40" fill="%23a47c5e" rx="8"/><circle cx="240" cy="230" r="24" fill="%23cdb79e"/><text x="200" y="520" font-family="Georgia" font-size="22" fill="%232c2c2c" text-anchor="middle">“You’re Brushing Wrong.”</text></svg>');
+      background-size: cover;
+      background-position: center;
+      box-shadow: var(--shadow-card);
+    }
+
+    .hero-title {
+      font-size: 2.4rem;
+      margin-top: 12px;
+    }
+
+    .hero-sub {
+      font-size: 1.25rem;
+      color: var(--soft-gray);
+      margin: 8px 0 16px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background: var(--warm-accent);
+      color: white;
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: 48px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      box-shadow: 0 4px 8px rgba(183, 110, 62, 0.1);
+      transition: all 0.15s ease;
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      margin: 12px 0 4px;
+    }
+
+    .cta-btn:hover {
+      background: #9f5b30;
+      box-shadow: 0 8px 14px rgba(0,0,0,0.05);
+      transform: translateY(-1px);
+    }
+
+    /* CARDS & PRODUCTS */
+    .checklist-card, .product-card {
+      background: #faf8f4;
+      border-radius: 24px;
+      padding: 24px 20px;
+      margin: 30px 0;
+      border: 1px solid var(--border-soft);
+    }
+
+    .checklist-card h3 {
+      margin-top: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .checklist-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 1.05rem;
+    }
+
+    .checklist-item input[type="checkbox"] {
+      margin-top: 4px;
+      transform: scale(1.2);
+      accent-color: var(--sage-trust);
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    .product-row {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .product-card {
+      background: white;
+      padding: 20px 18px;
+      margin: 10px 0;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: box-shadow 0.2s;
+    }
+
+    .product-img {
+      width: 100%;
+      border-radius: 18px;
+      margin-bottom: 16px;
+      background: #ede6dc;
+      object-fit: cover;
+      aspect-ratio: 1/1;
+      max-height: 240px;
+    }
+
+    .product-title {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .product-desc {
+      color: var(--soft-gray);
+      margin-bottom: 14px;
+    }
+
+    .product-link {
+      display: inline-block;
+      background: var(--sage-trust);
+      color: white;
+      padding: 10px 22px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 500;
+      align-self: flex-start;
+      margin-top: 8px;
+      font-size: 1rem;
+    }
+
+    .mistake-box, .pro-tip {
+      background: #fff6ef;
+      padding: 18px 20px;
+      border-radius: 20px;
+      margin: 24px 0;
+      border-left: 6px solid var(--warm-accent);
+    }
+
+    .coat-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    .coat-table td, .coat-table th {
+      padding: 12px 6px;
+      border-bottom: 1px solid var(--border-soft);
+      text-align: left;
+    }
+
+    .coat-table th {
+      font-weight: 600;
+      color: var(--sage-trust);
+    }
+
+    .final-cta {
+      background: #e7dfd1;
+      border-radius: 28px;
+      padding: 32px 24px;
+      text-align: center;
+      margin-top: 32px;
+    }
+
+    .small-note {
+      font-size: 0.85rem;
+      color: #6f6f6f;
+      margin-top: 18px;
+      text-align: center;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--border-soft);
+      margin: 28px 0;
+    }
+
+    /* interactive check persistence (minimal js class) */
+    .checklist-item input[type="checkbox"]:checked + label {
+      text-decoration: line-through;
+      color: #7e8a82;
+    }
+    label {
+      cursor: pointer;
+      flex: 1;
+    }
+
+    @media (min-width: 600px) {
+      .page-wrap { padding: 32px 32px 40px; }
+      h1 { font-size: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+  
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <span class="hero-badge">✧ Professional groomer insight</span>
+    <h1 class="hero-title">“You’re Brushing Wrong.”<br>— Every Pro Groomer</h1>
+    <div class="hero-image-placeholder" aria-label="Professional groomer holding slicker brush, confident expression, clean salon"></div>
+    <p class="hero-sub">Pin length. Angle. Density. Find your breed's perfect match.</p>
+    <a href="#product-rec" class="cta-btn">Find My Breed’s Match →</a>
+  </div>
+
+  <!-- HOOK / BENEFIT SECTION (meta intro) -->
+  <div class="meta-hook">
+    Pet stores stock 50+ brushes — and most of us guess. But coat type decides everything. Wrong brush = ineffective, painful, or damaging. Let’s change that.
+  </div>
+
+  <!-- FULL ARTICLE SECTION (integrated) -->
+  <article>
+    <!-- 1. Problem Identification -->
+    <h2>The quiet frustration of “I brushed, but they’re still shedding.”</h2>
+    <p>You stand in the grooming aisle, overwhelmed by slickers, rakes, pin brushes, and gloves. You grab something that looks popular. At home, your dog squirms, the fur flies everywhere except into the brush, and you wonder why professional groomers get that velvety smooth finish. The answer isn't more effort — it's the right tool for the right coat. And most of us are using the wrong one.</p>
+
+    <!-- 2. Why This Problem Happens -->
+    <h2>Why even devoted pet parents get it wrong</h2>
+    <p>Brushing isn't just about removing loose hair; it's about reaching the skin, stimulating circulation, and preventing mats. The issue? A brush made for a Poodle’s curls will glide harmlessly over a Husky’s dense undercoat. Meanwhile, a stiff rake on a short-coated Beagle can cause brush burn. Groomers learn coat types first — we usually learn by trial and error. The good news: once you match the brush to the breed, everything changes.</p>
+
+    <!-- 3. Emotional + Practical Impact -->
+    <div class="mistake-box">
+      <h3 style="margin-top:0;">The invisible cost of the wrong brush</h3>
+      <p><strong>Emotional:</strong> You feel like you’re failing your dog. Grooming becomes a chore, not a bonding ritual.<br>
+      <strong>Practical:</strong> Hidden mats tighten near the skin, causing pain. Shedding increases. You end up at the groomer for a “reset shave” — which could have been avoided.</p>
+      <p style="margin-bottom:0;">When you use the right brush, your dog leans in. That’s the goal.</p>
+    </div>
+
+    <!-- 4. Solutions / Tips Section (Coat Type Guide) -->
+    <h2>The pro’s coat-type blueprint</h2>
+    <p>Professional groomers categorize coats into five families. Identify yours, and you’ll know exactly what to reach for.</p>
+    
+    <table class="coat-table">
+      <tr><th>Coat type</th><th>Breeds</th><th>Pro tool match</th></tr>
+      <tr><td>Short / Smooth</td><td>Lab, Beagle, Boxer</td><td>Rubber curry brush or grooming glove</td></tr>
+      <tr><td>Double coat</td><td>Husky, Golden, Corgi</td><td>Undercoat rake + slicker brush</td></tr>
+      <tr><td>Long / Drop coat</td><td>Shih Tzu, Maltese, Yorkie</td><td>Pin brush + metal comb</td></tr>
+      <tr><td>Wire coat</td><td>Terriers, Schnauzer</td><td>Slicker brush + stripping knife</td></tr>
+      <tr><td>Curly / Wool</td><td>Poodle, Doodle, Bichon</td><td>Slicker brush + greyhound comb</td></tr>
+    </table>
+
+    <h3>Pin length matters — here’s why</h3>
+    <p>Short pins glide over short fur but can't penetrate a fluffy double coat. Long pins on a thin coat? They scrape the skin. The right pin length is the difference between a massage and an irritation.</p>
+
+    <!-- 5. Product Recommendation Section (embedded with trust) -->
+    <h2 id="product-rec">Brushes trusted by salon professionals — and your dog will love</h2>
+    <p>These are the exact tools groomers reach for when they want efficiency, comfort, and a show-ring finish. Each solves a specific coat challenge.</p>
+
+    <div class="product-row">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="https://i.imgur.com/xZiepzZ.jpeg" alt="Maxpower Planet Pet Grooming Rake - dual-sided undercoat rake" class="product-img" loading="lazy">
+        <div class="product-title">Maxpower Planet Original Pet Grooming Rake</div>
+        <div class="product-desc">The double-coat whisperer. If you have a Husky, Golden, or Shepherd, this rake gently pulls dead undercoat without cutting the top fur. It’s the tool that makes tumbleweeds of fur disappear before they hit your floor.</div>
+        <a href="https://amzn.to/4thsoiF" class="product-link" target="_blank" rel="nofollow noopener">Check price →</a>
+        <p style="font-size:0.9rem; margin-top:12px;"><em>Best for: double coats, heavy shedders.</em></p>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="https://i.imgur.com/nBICd68.jpeg" alt="SleekEZ Dog Brush for Shedding - unique wave pattern blade" class="product-img" loading="lazy">
+        <div class="product-title">SleekEZ Dog Brush for Shedding</div>
+        <div class="product-desc">This isn't a brush — it's a deshedding blade with a gentle wave pattern. Ideal for short, smooth coats (Labs, Beagles) and even horses. It removes loose hair in satisfying sheets without pulling. Simple, durable, and oddly relaxing.</div>
+        <a href="https://amzn.to/4vxnlw3" class="product-link" target="_blank" rel="nofollow noopener">Check price →</a>
+        <p style="font-size:0.9rem; margin-top:12px;"><em>Best for: short/smooth coats, finishing touch.</em></p>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="https://i.imgur.com/cd2EWC6.jpeg" alt="Swihauk Self Cleaning Slicker Brush - retractable pins" class="product-img" loading="lazy">
+        <div class="product-title">Swihauk Self Cleaning Slicker Brush</div>
+        <div class="product-desc">The every-day workhorse for curly and long coats. Fine bent wires reach deep without scratching, and the self-cleaning button retracts the pins — no more picking fluff out with a comb. Perfect for Doodles, Poodles, and Maltese.</div>
+        <a href="https://amzn.to/488p158" class="product-link" target="_blank" rel="nofollow noopener">Check price →</a>
+        <p style="font-size:0.9rem; margin-top:12px;"><em>Best for: curly, drop coats, everyday detangling.</em></p>
+      </div>
+    </div>
+
+    <!-- 6. How to Choose the Right Product Section -->
+    <h2>How to choose (without the guesswork)</h2>
+    <p>If you’re still unsure, answer these three questions:</p>
+    <ol style="margin-left:24px; margin-bottom:24px; font-size:1.05rem;">
+      <li><strong>Can you see skin when you part the fur?</strong> If not, you need longer pins or a rake.</li>
+      <li><strong>Does your dog have an undercoat that “blows” seasonally?</strong> Then a rake is non-negotiable.</li>
+      <li><strong>Are there mats behind the ears or legs?</strong> Start with a slicker and follow with a metal comb.</li>
+    </ol>
+
+    <!-- 7. Common Mistakes Section -->
+    <h2>The mistake that makes groomers wince</h2>
+    <div class="mistake-box">
+      <p><strong>Using a Furminator-style deshedding tool on a non-double-coated breed.</strong> These tools have blades that can cut and damage the topcoat of breeds like Labs or Boxers, leading to a dull, patchy appearance. They’re designed specifically for dense undercoat. For short coats, stick to rubber curry brushes like SleekEZ.</p>
+    </div>
+    <p><strong>Pro technique: “Line brushing.”</strong> Lift a section of coat, brush a small line down to the skin, then drop the next section. It's how groomers ensure they reach the skin — where mats are born — rather than just polishing the surface.</p>
+
+    <!-- 8. Quick Daily Action / Checklist Section -->
+    <div class="checklist-card">
+      <h3>📋 Your 5‑minute coat health reset</h3>
+      <p style="margin-bottom:18px;">Tap to check off — build a new ritual.</p>
+      <div class="checklist-grid">
+        <div class="checklist-item">
+          <input type="checkbox" id="item1"><label for="item1">Identify your dog’s coat type (use the table above).</label>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item2"><label for="item2">Check your current brush — does it match the recommendation?</label>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item3"><label for="item3">Part the fur and look for skin — if hidden, you need a longer pin/rake.</label>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item4"><label for="item4">Brush 3 minutes today using line brushing technique.</label>
+        </div>
+        <div class="checklist-item">
+          <input type="checkbox" id="item5"><label for="item5">Notice your dog’s reaction — calmer? Leaning in?</label>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9. Conclusion / Encouragement Section -->
+    <h2>You’re not just brushing — you’re bonding.</h2>
+    <p>Every stroke with the right tool tells your dog, “I see you, I care for you.” No more wrestling matches, no more guessing. You now have the exact roadmap that professional groomers use to keep coats healthy, shiny, and pain-free. Start with the right brush, and the rest is just love.</p>
+  </article>
+
+  <!-- FINAL CTA / ENCOURAGEMENT BLOCK -->
+  <div class="final-cta">
+    <h3 style="margin-top:0; border-left:none; padding-left:0;">Ready for a calmer, cleaner coat?</h3>
+    <p style="margin-bottom:24px;">Thousands of pet parents have switched to breed‑matched brushes — and their dogs actually look forward to grooming.</p>
+    <a href="#product-rec" class="cta-btn" style="background:var(--sage-trust);">Browse professional picks →</a>
+    <p style="margin-top:20px; font-size:0.9rem;">Still unsure? Use the checklist. Your dog will thank you.</p>
+  </div>
+
+  <!-- subtle affiliate disclosure -->
+  <div class="small-note">
+    ✦ As an Amazon Associate we may earn from qualifying purchases. We only recommend tools trusted by groomers.
+  </div>
+  <hr>
+  <p style="text-align:center; font-size:0.9rem; opacity:0.7;">© The Groomer’s Guide — For pets who deserve pro care at home.</p>
+</div>
+
+<!-- minimal js for checklist interactive state persistence (pure style above, but keeps state) -->
+<script>
+  (function() {
+    // tiny script to make checklist interaction friendly; uses localstorage for fun micro-commitment
+    const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
+    checkboxes.forEach(cb => {
+      // load from storage?
+      const saved = localStorage.getItem('brushChecklist_' + cb.id);
+      if (saved === 'true') cb.checked = true;
+      
+      cb.addEventListener('change', (e) => {
+        localStorage.setItem('brushChecklist_' + cb.id, cb.checked);
+        // optional subtle encouragement if all checked? (soft persuasion)
+        const all = [...checkboxes].every(c => c.checked);
+        if(all) {
+          // micro-delight
+          console.log('🎉 All steps checked — you’re on your way to pro-level grooming!');
+        }
+      });
+    });
+  })();
+</script>
+</body>
+</html>
